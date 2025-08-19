@@ -1,0 +1,7 @@
+# HTTPS - HOW TO GET 200 CODE
+import requests
+response = requests.get("https://sandboxapicdc.cisco.com/",
+                        verify=False  # <---- Added
+                       )
+print(response)
+# print(response.text)
